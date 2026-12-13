@@ -1,0 +1,1025 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-13T07:14:07+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-13T07:14:07+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 002006 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/002006 --output ./derivatives bash './code/run.sh' '.' '002006' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/002006/draft/dandiset.yaml?versionId=3wjscFFRNPZyFsI21x_H8KuGXI44Qiyb'"...
+2026-12-13T07:14:07+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 002006 from its S3 manifest ===
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Alana/sub-Alana_ses-nojuicevlsVLS44.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Archer/sub-Archer_ses-nojuicevlsVLS41.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Alana/sub-Alana_ses-nojuicevlsVLS45.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Alana/sub-Alana_ses-nojuicevlsVLS42.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Archer/sub-Archer_ses-nojuicevlsVLS42.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-B5/sub-B5_ses-dlsgcampDLS13.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-B5/sub-B5_ses-dlsgcampDLS15.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-B5/sub-B5_ses-dlsgcampDLS17.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-B5/sub-B5_ses-dlsgcampDLS9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-B5/sub-B5_ses-dlsgcampDLS19.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-B5/sub-B5_ses-sncSNc13.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-B5/sub-B5_ses-sncSNc14.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-B5/sub-B5_ses-sncSNc15.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-B5/sub-B5_ses-sncSNc17.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-B5/sub-B5_ses-sncSNc9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-B5/sub-B5_ses-vtaVTA12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-B5/sub-B5_ses-vtaVTA14.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-B5/sub-B5_ses-vtaVTA16p2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-B5/sub-B5_ses-vtaVTA16p1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-B5/sub-B5_ses-vtaVTA18.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-B5/sub-B5_ses-vtaVTA20p2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-B5/sub-B5_ses-vtaVTA20p1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-B5/sub-B5_ses-vtaVTA20p4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-B5/sub-B5_ses-vtaVTA20p3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-B5/sub-B5_ses-vtaVTA8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-B6/sub-B6_ses-dlsgcampDLS10.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-B6/sub-B6_ses-dlsgcampDLS11.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-B6/sub-B6_ses-dlsgcampDLS13.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-B6/sub-B6_ses-dlsgcampDLS7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-B6/sub-B6_ses-sncSNc10.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-B6/sub-B6_ses-sncSNc11.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-B6/sub-B6_ses-sncSNc12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-B6/sub-B6_ses-sncSNc7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-B6/sub-B6_ses-sncSNc9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-B6/sub-B6_ses-vtaVTA12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-B6/sub-B6_ses-vtaVTA8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-B6/sub-B6_ses-vtaVTA9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Bob/sub-Bob_ses-gulpVLS19.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Bob/sub-Bob_ses-gulpVLS29.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Bob/sub-Bob_ses-gulpVLS35.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Bob/sub-Bob_ses-gulpcontrolVLS31.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Bob/sub-Bob_ses-gulpcontrolnewVLS38.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Bob/sub-Bob_ses-gulpcontrolVLS36.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Elle/sub-Elle_ses-nojuicevlsVLS35.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Bob/sub-Bob_ses-gulpnewVLS37.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Elle/sub-Elle_ses-nojuicevlsVLS39.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Feisty/sub-Feisty_ses-feistyshamX19.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Feisty/sub-Feisty_ses-feistyshamX17.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Feisty/sub-Feisty_ses-feistyshamX23.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Feisty/sub-Feisty_ses-feistyshamX21.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Feisty/sub-Feisty_ses-feistyshamX25.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Feisty/sub-Feisty_ses-feistyshamX27.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Feisty/sub-Feisty_ses-feistyshamX29.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Feisty/sub-Feisty_ses-feistyshamX38.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Feisty/sub-Feisty_ses-feistyshamX41.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Feisty/sub-Feisty_ses-feistystimVLS16.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Feisty/sub-Feisty_ses-feistystimVLS18.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Feisty/sub-Feisty_ses-feistystimVLS20.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Feisty/sub-Feisty_ses-feistyshamX36.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Feisty/sub-Feisty_ses-feistystimVLS22.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Feisty/sub-Feisty_ses-feistystimVLS24.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Feisty/sub-Feisty_ses-feistystimVLS26.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Feisty/sub-Feisty_ses-feistystimVLS28.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Feisty/sub-Feisty_ses-feistystimVLS35.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Feisty/sub-Feisty_ses-feistystimVLS37.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Feisty/sub-Feisty_ses-feistystimVLS40.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-fuchsiashamX15.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-fuchsiashamX17.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-fuchsiashamX19.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-fuchsiashamX21.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-fuchsiashamX23.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-fuchsiashamX24.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-fuchsiashamX28.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-fuchsiashamX30.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-fuchsiashamX34.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-fuchsiashamX26.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-fuchsiastimVLS14.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-fuchsiashamX32.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-fuchsiastimVLS18.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-fuchsiastimVLS16.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-fuchsiastimVLS20.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-fuchsiastimVLS22.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-fuchsiastimVLS25.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-fuchsiastimVLS29.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-fuchsiastimVLS31.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-fuchsiastimVLS27.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-rdlightVLS14.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-fuchsiastimVLS33.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-rdlightVLS16.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-rdlightVLS20.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-rdlightVLS18.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-rdlightVLS22.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-rdlightVLS25.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-rdlightVLS27.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-rdlightVLS29.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-rdlightVLS31.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-rdlightVLS33.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-zzsallshamVLS46.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-zzsallstimVLS45.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-H6/sub-H6_ses-sncSNc7p1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-zztnewjuiceVLS54.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-zztoldnojuiceVLS53.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-H6/sub-H6_ses-vtaVTA12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-H6/sub-H6_ses-vtaVTA9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Fuchsia/sub-Fuchsia_ses-zzsrewstimVLS51.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-H6/sub-H6_ses-vtaVTA15.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-H7/sub-H7_ses-dlsgcampDLS12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-H7/sub-H7_ses-dlsgcampDLS10.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-H7/sub-H7_ses-dlsgcampDLS14p2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-H7/sub-H7_ses-dlsgcampDLS8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-H7/sub-H7_ses-sncSNc10.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-H7/sub-H7_ses-sncSNc11.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jack/sub-Jack_ses-jackshamX47.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jack/sub-Jack_ses-jackshamX49.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-H7/sub-H7_ses-sncSNc8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-H7/sub-H7_ses-sncSNc9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jack/sub-Jack_ses-jackshamX53.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jack/sub-Jack_ses-jackshamX55.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jack/sub-Jack_ses-jackshamX59.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jack/sub-Jack_ses-jackstimVLS26.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jack/sub-Jack_ses-jackstimVLS28.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jack/sub-Jack_ses-jackstimVLS34.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jack/sub-Jack_ses-jackshamX51.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jack/sub-Jack_ses-jackstimVLS36.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jack/sub-Jack_ses-jackstimVLS38.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jack/sub-Jack_ses-jackstimVLS46.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jack/sub-Jack_ses-jackstimVLS50.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jack/sub-Jack_ses-jackstimVLS48.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jack/sub-Jack_ses-jackstimVLS54.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jack/sub-Jack_ses-jackstimVLS52.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jack/sub-Jack_ses-jackstimVLS58.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jack/sub-Jack_ses-jackstimVLS60.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jack/sub-Jack_ses-nojuicevlsVLS41.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jack/sub-Jack_ses-zzsallshamVLS69.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jack/sub-Jack_ses-zzsallshamVLS72.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jack/sub-Jack_ses-zzsrewshamVLS72.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jack/sub-Jack_ses-zzsallstimVLS71.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jack/sub-Jack_ses-zzsrewshamVLS75.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jake/sub-Jake_ses-jakeshamX58.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jack/sub-Jack_ses-zzsrewstimVLS78.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jake/sub-Jake_ses-jakeshamX62.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jake/sub-Jake_ses-jakeshamX60.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jake/sub-Jake_ses-jakeshamX64.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jake/sub-Jake_ses-jakeshamX66.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jake/sub-Jake_ses-jakeshamX69.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jack/sub-Jack_ses-zzsrewstimVLS74.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jake/sub-Jake_ses-jakeshamX75.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jake/sub-Jake_ses-jakeshamX77.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jake/sub-Jake_ses-jakeshamX71.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jake/sub-Jake_ses-jakeshamX73.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jake/sub-Jake_ses-jakestimVLS61.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jake/sub-Jake_ses-jakestimVLS59.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jake/sub-Jake_ses-jakestimVLS63.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jake/sub-Jake_ses-jakestimVLS16.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jake/sub-Jake_ses-jakestimVLS65.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jake/sub-Jake_ses-jakestimVLS67.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jake/sub-Jake_ses-jakestimVLS70.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jake/sub-Jake_ses-jakestimVLS72.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jake/sub-Jake_ses-jakestimVLS76.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jake/sub-Jake_ses-jakestimVLS74.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jake/sub-Jake_ses-zzsrewshamVLS77.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jake/sub-Jake_ses-zzsrewstimVLS78.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Jake/sub-Jake_ses-zztoldnojuiceVLS81.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Lazarus/sub-Lazarus_ses-lazarusshamX16.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Lazarus/sub-Lazarus_ses-lazarusshamX18.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Lazarus/sub-Lazarus_ses-lazarusshamX20.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Lazarus/sub-Lazarus_ses-lazarusshamX22.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Lazarus/sub-Lazarus_ses-lazarusshamX24.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Lazarus/sub-Lazarus_ses-lazarusshamX26.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Lazarus/sub-Lazarus_ses-lazarusshamX28.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Lazarus/sub-Lazarus_ses-lazarusshamX30.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Lazarus/sub-Lazarus_ses-lazarusshamX34.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Lazarus/sub-Lazarus_ses-lazarusshamX32.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Lazarus/sub-Lazarus_ses-lazarusstimVLS17.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Lazarus/sub-Lazarus_ses-lazarusstimVLS15.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Lazarus/sub-Lazarus_ses-lazarusstimVLS19.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Lazarus/sub-Lazarus_ses-lazarusstimVLS23.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Lazarus/sub-Lazarus_ses-lazarusstimVLS21.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Lazarus/sub-Lazarus_ses-lazarusstimVLS25.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Lazarus/sub-Lazarus_ses-lazarusstimVLS27.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Lazarus/sub-Lazarus_ses-lazarusstimVLS31.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-lokishamX20.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-lokishamX18.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-lokishamX22.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Lazarus/sub-Lazarus_ses-lazarusstimVLS29.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Lazarus/sub-Lazarus_ses-lazarusstimVLS33.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-lokishamX24.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-lokishamX26.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-lokishamX32.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-lokishamX28.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-lokishamX34.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-lokishamX30.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-lokishamX36.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-lokistimVLS17.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-lokistimVLS21.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-lokistimVLS19.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-lokistimVLS25.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-lokistimVLS23.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-lokistimVLS27.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-lokistimVLS31.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-lokistimVLS29.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-lokistimVLS35.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-lokistimVLS33.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-rdlightVLS17.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-rdlightVLS19.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-rdlightVLS21.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-rdlightVLS23.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-rdlightVLS25.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-rdlightVLS27.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-rdlightVLS29.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-rdlightVLS31.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-rdlightVLS35.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-rdlightVLS33.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-zzsrewshamVLS42.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-zzjVLS41.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-zzsrewstimVLS45.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-zztoldnojuiceVLS48.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-MrT/sub-MrT_ses-zztnewnojuiceVLS64.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Loki/sub-Loki_ses-zztnewjuiceVLS49.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-MrT/sub-MrT_ses-zztoldjuiceVLS36.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-MrT/sub-MrT_ses-zztoldjuiceVLS37.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-MrT/sub-MrT_ses-zztoldjuiceVLS39.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-MrT/sub-MrT_ses-zztnewnojuiceVLS62.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-MrT/sub-MrT_ses-zztoldjuiceVLS42.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-MrT/sub-MrT_ses-zztoldjuiceVLS41.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-MrT/sub-MrT_ses-zztoldjuiceVLS43.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-MrT/sub-MrT_ses-zztoldjuiceVLS45.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-MrT/sub-MrT_ses-zztoldjuiceVLS47.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-MrT/sub-MrT_ses-zztoldjuiceVLS48.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-MrT/sub-MrT_ses-zztoldjuiceVLS49.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-MrT/sub-MrT_ses-zztoldjuiceVLS51.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-MrT/sub-MrT_ses-zztoldjuiceVLS50.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-MrT/sub-MrT_ses-zztoldjuiceVLS46.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-MrT/sub-MrT_ses-zztoldjuiceVLS53.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-MrT/sub-MrT_ses-zztoldjuiceVLS54.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-MrT/sub-MrT_ses-zztoldjuiceVLS57.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-MrT/sub-MrT_ses-zztoldjuiceVLS58.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-MrT/sub-MrT_ses-zztoldjuiceVLS56.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-MrT/sub-MrT_ses-zztoldjuiceVLS55.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-MrT/sub-MrT_ses-zztoldjuiceVLS60.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-oktshamX15.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-MrT/sub-MrT_ses-zztoldjuiceVLS63.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-MrT/sub-MrT_ses-zztoldjuiceVLS61.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-MrT/sub-MrT_ses-zztoldjuiceVLS65.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-oktshamX17.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-oktshamX19.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-oktshamX21.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-oktshamX27.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-oktshamX23.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-oktshamX25.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-oktshamX29.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-oktshamX31.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-oktshamX33.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-oktstimVLS14.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-oktstimVLS16.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-oktstimVLS20.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-oktstimVLS18.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-oktstimVLS24.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-oktstimVLS22.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-oktstimVLS26.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-oktstimVLS28.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-oktstimVLS32.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-oktstimVLS30.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-rdlightVLS16.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-rdlightVLS14.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-rdlightVLS18.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-rdlightVLS22.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-rdlightVLS20.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-rdlightVLS26.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-rdlightVLS28.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-rdlightVLS24.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-rdlightVLS30.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-rdlightVLS32.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-zzjmatchedVLS43.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-zzjVLS42.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-zzjmatchedVLS40.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-zzsrewstimVLS47.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-zztnewjuiceVLS51.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-OktoberfestB/sub-OktoberfestB_ses-gulpVLS23.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-zztoldnojuiceVLS49.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-OktoberfestB/sub-OktoberfestB_ses-gulpVLS26.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-OktoberfestB/sub-OktoberfestB_ses-gulpcontrolVLS25.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-OktoberfestB/sub-OktoberfestB_ses-gulpVLS32.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-OktoberfestB/sub-OktoberfestB_ses-gulpcontrolVLS29.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Oktoberfest/sub-Oktoberfest_ses-zztnewjuiceVLS52.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-OktoberfestB/sub-OktoberfestB_ses-gulpVLS39.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-OktoberfestB/sub-OktoberfestB_ses-gulpcontrolVLS34.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-OktoberfestB/sub-OktoberfestB_ses-gulpcontrolVLS41.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-OktoberfestB/sub-OktoberfestB_ses-gulpcontrolnewVLS47.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-OktoberfestB/sub-OktoberfestB_ses-gulpcontrolnewVLS43.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-OktoberfestB/sub-OktoberfestB_ses-gulpnewVLS42.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-OktoberfestB/sub-OktoberfestB_ses-gulpcontrolVLS40.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-OktoberfestB/sub-OktoberfestB_ses-gulpnewVLS46.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Paisley/sub-Paisley_ses-nojuicevlsVLS23.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Paisley/sub-Paisley_ses-nojuicevlsVLS25.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Paulie/sub-Paulie_ses-zztnewjuiceVLS52.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Paulie/sub-Paulie_ses-zztnewjuiceVLS53.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Paulie/sub-Paulie_ses-zztnewjuiceVLS55.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Paulie/sub-Paulie_ses-zztnewjuiceVLS54.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Paulie/sub-Paulie_ses-zztnewjuiceVLS56.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Paulie/sub-Paulie_ses-zztnewnojuiceVLS58.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Paulie/sub-Paulie_ses-zztnewnojuiceVLS60.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Paulie/sub-Paulie_ses-zztoldjuiceVLS28.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Paulie/sub-Paulie_ses-zztoldjuiceVLS30.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Paulie/sub-Paulie_ses-zztoldjuiceVLS32.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Paulie/sub-Paulie_ses-zztoldjuiceVLS41.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Paulie/sub-Paulie_ses-zztoldjuiceVLS38.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Paulie/sub-Paulie_ses-zztoldjuiceVLS43.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Paulie/sub-Paulie_ses-zztoldjuiceVLS44.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Paulie/sub-Paulie_ses-zztoldjuiceVLS45.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Paulie/sub-Paulie_ses-zztoldjuiceVLS46.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Paulie/sub-Paulie_ses-zztoldjuiceVLS48.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Peter/sub-Peter_ses-gulpVLS20.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Paulie/sub-Paulie_ses-zztoldjuiceVLS50.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Peter/sub-Peter_ses-gulpVLS25.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Peter/sub-Peter_ses-gulpVLS30.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Peter/sub-Peter_ses-gulpVLS34.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Peter/sub-Peter_ses-gulpcontrolVLS28.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Peter/sub-Peter_ses-gulpcontrolVLS32.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Peter/sub-Peter_ses-gulpcontrolVLS36.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Peter/sub-Peter_ses-gulpcontrolnewVLS41.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Peter/sub-Peter_ses-gulpnewVLS40.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Randy/sub-Randy_ses-nojuicevlsVLS44.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-rdlightVLS16.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-rdlightVLS18.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-rdlightVLS22.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-rdlightVLS20.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-rdlightVLS24.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-rdlightVLS26.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-rdlightVLS28.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Randy/sub-Randy_ses-nojuicevlsVLS46.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-rdlightVLS30.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-rdlightVLS32.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-rdlightVLS34.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-thorshamX17.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-thorshamX19.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-thorshamX21.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-thorshamX23.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-thorshamX27.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-thorshamX31.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-thorshamX29.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-thorshamX25.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-thorshamX33.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-thorshamX35.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-thorstimVLS18.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-thorstimVLS16.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-thorstimVLS20.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-thorstimVLS22.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-thorstimVLS24.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-thorstimVLS26.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-thorstimVLS28.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-thorstimVLS30.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-thorstimVLS32.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-thorstimVLS34.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-zzjmatchedVLS38.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-zzjVLS40.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-zzsrewshamVLS41.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-zzjmatchedVLS41.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-zzsrewstimVLS44.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-zztoldnojuiceVLS45.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-zztnewjuiceVLS46.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-Thor/sub-Thor_ses-zztnewjuiceVLS47.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-g1m/sub-g1m_ses-da2mDLS11.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-g1m/sub-g1m_ses-da2mDLS12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-g1m/sub-g1m_ses-da2mDLS6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-g1m/sub-g1m_ses-da2mDLS7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-g1m/sub-g1m_ses-da2mDLS8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-g1m/sub-g1m_ses-da2mDLS10.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-g1m/sub-g1m_ses-da2mDLS9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-g2f/sub-g2f_ses-da2mDLS11.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-g2f/sub-g2f_ses-da2mDLS5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-g2f/sub-g2f_ses-da2mDLS12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-g2f/sub-g2f_ses-da2mDLS7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-g2f/sub-g2f_ses-da2mDLS8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-g2f/sub-g2f_ses-da2mDLS9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-g3m/sub-g3m_ses-da2mDLS10.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-g3m/sub-g3m_ses-da2mDLS11.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-g3m/sub-g3m_ses-da2mDLS6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-g3m/sub-g3m_ses-da2mDLS12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-g3m/sub-g3m_ses-da2mDLS9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-g3m/sub-g3m_ses-da2mDLS8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-g5m/sub-g5m_ses-da2mDLS10.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-g5m/sub-g5m_ses-da2mDLS11.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-g5m/sub-g5m_ses-da2mDLS12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-g5m/sub-g5m_ses-da2mDLS6.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-g5m/sub-g5m_ses-da2mDLS7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s1f/sub-s1f_ses-dlightDLS10.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-g5m/sub-g5m_ses-da2mDLS8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s1f/sub-s1f_ses-dlightDLS11.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s1f/sub-s1f_ses-dlightDLS14.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s1f/sub-s1f_ses-dlightDLS13.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s1f/sub-s1f_ses-dlightDLS15.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s1f/sub-s1f_ses-dlightDLS16.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s1f/sub-s1f_ses-dlightDLS18.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s1f/sub-s1f_ses-dlightDLS17.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s1f/sub-s1f_ses-dlightDLS12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s1f/sub-s1f_ses-dlightDLS19.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s1f/sub-s1f_ses-dlightDLS20.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s1f/sub-s1f_ses-dlightDLS21.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s1f/sub-s1f_ses-dlightDLS23.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s1f/sub-s1f_ses-dlightDLS25.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s1f/sub-s1f_ses-dlightDLS26.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s1f/sub-s1f_ses-dlightDLS7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s1f/sub-s1f_ses-dlightDLS5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s1f/sub-s1f_ses-dlightDLS24.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s1f/sub-s1f_ses-dlightDLS9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s2m/sub-s2m_ses-dlightDLS10.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s2m/sub-s2m_ses-dlightDLS11.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s2m/sub-s2m_ses-dlightDLS12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s2m/sub-s2m_ses-dlightDLS14.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s2m/sub-s2m_ses-dlightDLS15.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s2m/sub-s2m_ses-dlightDLS17.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s2m/sub-s2m_ses-dlightDLS18.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s2m/sub-s2m_ses-dlightDLS21p1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s2m/sub-s2m_ses-dlightDLS19.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s2m/sub-s2m_ses-dlightDLS20.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s2m/sub-s2m_ses-dlightDLS21p2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s2m/sub-s2m_ses-dlightDLS13.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s2m/sub-s2m_ses-dlightDLS7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s2m/sub-s2m_ses-dlightDLS8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s2m/sub-s2m_ses-dlightDLS22.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s2m/sub-s2m_ses-dlightDLS9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s3f/sub-s3f_ses-dlightDLS10.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s3f/sub-s3f_ses-dlightDLS11.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s3f/sub-s3f_ses-dlightDLS12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s3f/sub-s3f_ses-dlightDLS13.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s3f/sub-s3f_ses-dlightDLS14.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s3f/sub-s3f_ses-dlightDLS15.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s3f/sub-s3f_ses-dlightDLS16.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s3f/sub-s3f_ses-dlightDLS18.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s3f/sub-s3f_ses-dlightDLS20.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s3f/sub-s3f_ses-dlightDLS21.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s3f/sub-s3f_ses-dlightDLS22.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s3f/sub-s3f_ses-dlightDLS19.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s3f/sub-s3f_ses-dlightDLS17.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s3f/sub-s3f_ses-dlightDLS23.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s3f/sub-s3f_ses-dlightDLS25.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s3f/sub-s3f_ses-dlightDLS24.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s3f/sub-s3f_ses-dlightDLS26.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s3f/sub-s3f_ses-dlightDLS7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s3f/sub-s3f_ses-dlightDLS5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s3f/sub-s3f_ses-dlightDLS9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s4m/sub-s4m_ses-dlightDLS10.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s4m/sub-s4m_ses-dlightDLS11.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s4m/sub-s4m_ses-dlightDLS13.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s4m/sub-s4m_ses-dlightDLS12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s4m/sub-s4m_ses-dlightDLS14.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s4m/sub-s4m_ses-dlightDLS16.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s4m/sub-s4m_ses-dlightDLS8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s4m/sub-s4m_ses-dlightDLS7.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s4m/sub-s4m_ses-dlightDLS15.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s4m/sub-s4m_ses-dlightDLS9.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s5f/sub-s5f_ses-dlightDLS10.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s5f/sub-s5f_ses-dlightDLS11.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s5f/sub-s5f_ses-dlightDLS8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s5f/sub-s5f_ses-dlightDLS13.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s5f/sub-s5f_ses-dlightDLS12.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002006/sub-s5f/sub-s5f_ses-dlightDLS9.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 458)
+Registered 458 of 458 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 002006 (--missing-file-content=stream, -J 8) ===
+2026-12-13 07:14:15,475 [    INFO] Validating 458 files
+2026-12-13 07:14:27,047 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 07:14:27,068 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 07:14:27,137 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 07:14:27,234 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 07:14:27,250 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 07:14:27,350 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 07:14:28,051 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 07:14:28,110 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 07:14:28,495 [    INFO] [1/458] sub-B5/sub-B5_ses-vtaVTA12.nwb: 2 issues
+2026-12-13 07:14:28,495 [    INFO] [2/458] sub-B5/sub-B5_ses-vtaVTA16p1.nwb: 2 issues
+2026-12-13 07:14:29,062 [    INFO] [3/458] sub-Paisley/sub-Paisley_ses-nojuicevlsVLS25.nwb: 1 issue
+2026-12-13 07:14:29,120 [    INFO] [4/458] sub-Paisley/sub-Paisley_ses-nojuicevlsVLS23.nwb: 1 issue
+2026-12-13 07:14:29,251 [    INFO] [5/458] sub-Randy/sub-Randy_ses-nojuicevlsVLS46.nwb: 1 issue
+2026-12-13 07:14:29,274 [    INFO] [6/458] sub-B5/sub-B5_ses-vtaVTA14.nwb: 2 issues
+2026-12-13 07:14:29,481 [    INFO] [7/458] sub-Randy/sub-Randy_ses-nojuicevlsVLS44.nwb: 1 issue
+2026-12-13 07:14:29,562 [    INFO] [8/458] sub-B5/sub-B5_ses-dlsgcampDLS19.nwb: 1 issue
+2026-12-13 07:14:32,429 [    INFO] [9/458] sub-B5/sub-B5_ses-dlsgcampDLS9.nwb: 2 issues
+2026-12-13 07:14:33,003 [    INFO] [10/458] sub-B5/sub-B5_ses-vtaVTA16p2.nwb: 2 issues
+2026-12-13 07:14:33,499 [    INFO] [11/458] sub-B5/sub-B5_ses-dlsgcampDLS13.nwb: 2 issues
+2026-12-13 07:14:33,950 [    INFO] [12/458] sub-B5/sub-B5_ses-vtaVTA20p2.nwb: 2 issues
+2026-12-13 07:14:33,969 [    INFO] [13/458] sub-B5/sub-B5_ses-sncSNc14.nwb: 2 issues
+2026-12-13 07:14:34,201 [    INFO] [14/458] sub-B5/sub-B5_ses-dlsgcampDLS17.nwb: 2 issues
+2026-12-13 07:14:34,399 [    INFO] [15/458] sub-B5/sub-B5_ses-sncSNc17.nwb: 2 issues
+2026-12-13 07:14:34,618 [    INFO] [16/458] sub-B5/sub-B5_ses-vtaVTA20p3.nwb: 2 issues
+2026-12-13 07:14:36,602 [    INFO] [17/458] sub-B5/sub-B5_ses-sncSNc9.nwb: 2 issues
+2026-12-13 07:14:37,018 [    INFO] [18/458] sub-B5/sub-B5_ses-vtaVTA8.nwb: 2 issues
+2026-12-13 07:14:37,056 [    INFO] [19/458] sub-B5/sub-B5_ses-sncSNc13.nwb: 2 issues
+2026-12-13 07:14:38,050 [    INFO] [20/458] sub-B5/sub-B5_ses-dlsgcampDLS15.nwb: 2 issues
+2026-12-13 07:14:38,813 [    INFO] [21/458] sub-B5/sub-B5_ses-sncSNc15.nwb: 2 issues
+2026-12-13 07:14:38,876 [    INFO] [22/458] sub-B5/sub-B5_ses-vtaVTA18.nwb: 2 issues
+2026-12-13 07:14:39,185 [    INFO] [23/458] sub-B5/sub-B5_ses-vtaVTA20p1.nwb: 2 issues
+2026-12-13 07:14:39,213 [    INFO] [24/458] sub-B5/sub-B5_ses-vtaVTA20p4.nwb: 2 issues
+2026-12-13 07:14:41,405 [    INFO] [25/458] sub-MrT/sub-MrT_ses-zztoldjuiceVLS43.nwb: 1 issue
+2026-12-13 07:14:41,901 [    INFO] [26/458] sub-MrT/sub-MrT_ses-zztoldjuiceVLS54.nwb: 1 issue
+2026-12-13 07:14:42,217 [    INFO] [27/458] sub-MrT/sub-MrT_ses-zztoldjuiceVLS65.nwb: 1 issue
+2026-12-13 07:14:43,343 [    INFO] [28/458] sub-MrT/sub-MrT_ses-zztoldjuiceVLS49.nwb: 1 issue
+2026-12-13 07:14:44,202 [    INFO] [29/458] sub-MrT/sub-MrT_ses-zztoldjuiceVLS53.nwb: 1 issue
+2026-12-13 07:14:44,477 [    INFO] [30/458] sub-MrT/sub-MrT_ses-zztoldjuiceVLS63.nwb: 1 issue
+2026-12-13 07:14:44,528 [    INFO] [31/458] sub-MrT/sub-MrT_ses-zztoldjuiceVLS36.nwb: 1 issue
+2026-12-13 07:14:45,119 [    INFO] [32/458] sub-MrT/sub-MrT_ses-zztoldjuiceVLS48.nwb: 1 issue
+2026-12-13 07:14:46,552 [    INFO] [33/458] sub-MrT/sub-MrT_ses-zztoldjuiceVLS42.nwb: 1 issue
+2026-12-13 07:14:47,258 [    INFO] [34/458] sub-MrT/sub-MrT_ses-zztnewnojuiceVLS62.nwb: 1 issue
+2026-12-13 07:14:47,819 [    INFO] [35/458] sub-MrT/sub-MrT_ses-zztoldjuiceVLS46.nwb: 1 issue
+2026-12-13 07:14:49,041 [    INFO] [36/458] sub-MrT/sub-MrT_ses-zztoldjuiceVLS61.nwb: 1 issue
+2026-12-13 07:14:49,820 [    INFO] [37/458] sub-MrT/sub-MrT_ses-zztoldjuiceVLS39.nwb: 1 issue
+2026-12-13 07:14:50,670 [    INFO] [38/458] sub-MrT/sub-MrT_ses-zztoldjuiceVLS41.nwb: 1 issue
+2026-12-13 07:14:50,728 [    INFO] [39/458] sub-MrT/sub-MrT_ses-zztoldjuiceVLS55.nwb: 1 issue
+2026-12-13 07:14:50,994 [    INFO] [40/458] sub-MrT/sub-MrT_ses-zztoldjuiceVLS58.nwb: 1 issue
+2026-12-13 07:14:52,051 [    INFO] [41/458] sub-MrT/sub-MrT_ses-zztoldjuiceVLS60.nwb: 1 issue
+2026-12-13 07:14:52,341 [    INFO] [42/458] sub-MrT/sub-MrT_ses-zztoldjuiceVLS45.nwb: 1 issue
+2026-12-13 07:14:53,280 [    INFO] [43/458] sub-MrT/sub-MrT_ses-zztoldjuiceVLS57.nwb: 1 issue
+2026-12-13 07:14:54,326 [    INFO] [44/458] sub-MrT/sub-MrT_ses-zztoldjuiceVLS47.nwb: 1 issue
+2026-12-13 07:14:55,079 [    INFO] [45/458] sub-MrT/sub-MrT_ses-zztoldjuiceVLS56.nwb: 1 issue
+2026-12-13 07:14:55,880 [    INFO] [46/458] sub-MrT/sub-MrT_ses-zztoldjuiceVLS51.nwb: 1 issue
+2026-12-13 07:14:55,927 [    INFO] [47/458] sub-MrT/sub-MrT_ses-zztoldjuiceVLS37.nwb: 1 issue
+2026-12-13 07:14:56,312 [    INFO] [48/458] sub-MrT/sub-MrT_ses-zztnewnojuiceVLS64.nwb: 1 issue
+2026-12-13 07:14:56,875 [    INFO] [49/458] sub-g3m/sub-g3m_ses-da2mDLS9.nwb: 1 issue
+2026-12-13 07:14:57,415 [    INFO] [50/458] sub-MrT/sub-MrT_ses-zztoldjuiceVLS50.nwb: 1 issue
+2026-12-13 07:14:58,167 [    INFO] [51/458] sub-g3m/sub-g3m_ses-da2mDLS6.nwb: 1 issue
+2026-12-13 07:14:58,844 [    INFO] [52/458] sub-g3m/sub-g3m_ses-da2mDLS12.nwb: 1 issue
+2026-12-13 07:14:59,802 [    INFO] [53/458] sub-g3m/sub-g3m_ses-da2mDLS10.nwb: 1 issue
+2026-12-13 07:15:00,887 [    INFO] [54/458] sub-g3m/sub-g3m_ses-da2mDLS8.nwb: 1 issue
+2026-12-13 07:15:01,104 [    INFO] [55/458] sub-g3m/sub-g3m_ses-da2mDLS11.nwb: 2 issues
+2026-12-13 07:15:01,588 [    INFO] [56/458] sub-Archer/sub-Archer_ses-nojuicevlsVLS41.nwb: 1 issue
+2026-12-13 07:15:02,251 [    INFO] [57/458] sub-Archer/sub-Archer_ses-nojuicevlsVLS42.nwb: 1 issue
+2026-12-13 07:15:02,609 [    INFO] [58/458] sub-Paulie/sub-Paulie_ses-zztoldjuiceVLS44.nwb: 1 issue
+2026-12-13 07:15:03,280 [    INFO] [59/458] sub-Paulie/sub-Paulie_ses-zztnewjuiceVLS54.nwb: 1 issue
+2026-12-13 07:15:04,031 [    INFO] [60/458] sub-Paulie/sub-Paulie_ses-zztnewjuiceVLS56.nwb: 1 issue
+2026-12-13 07:15:04,982 [    INFO] [61/458] sub-Paulie/sub-Paulie_ses-zztoldjuiceVLS38.nwb: 1 issue
+2026-12-13 07:15:05,949 [    INFO] [62/458] sub-Paulie/sub-Paulie_ses-zztnewnojuiceVLS58.nwb: 1 issue
+2026-12-13 07:15:06,028 [    INFO] [63/458] sub-Paulie/sub-Paulie_ses-zztnewjuiceVLS55.nwb: 1 issue
+2026-12-13 07:15:06,688 [    INFO] [64/458] sub-Paulie/sub-Paulie_ses-zztoldjuiceVLS48.nwb: 1 issue
+2026-12-13 07:15:07,248 [    INFO] [65/458] sub-Paulie/sub-Paulie_ses-zztnewjuiceVLS53.nwb: 1 issue
+2026-12-13 07:15:07,822 [    INFO] [66/458] sub-Paulie/sub-Paulie_ses-zztoldjuiceVLS41.nwb: OK
+2026-12-13 07:15:08,202 [    INFO] [67/458] sub-Paulie/sub-Paulie_ses-zztnewnojuiceVLS60.nwb: 1 issue
+2026-12-13 07:15:09,256 [    INFO] [68/458] sub-Paulie/sub-Paulie_ses-zztoldjuiceVLS30.nwb: OK
+2026-12-13 07:15:10,415 [    INFO] [69/458] sub-Paulie/sub-Paulie_ses-zztoldjuiceVLS46.nwb: 1 issue
+2026-12-13 07:15:11,205 [    INFO] [70/458] sub-Paulie/sub-Paulie_ses-zztoldjuiceVLS43.nwb: 1 issue
+2026-12-13 07:15:11,371 [    INFO] [71/458] sub-Paulie/sub-Paulie_ses-zztoldjuiceVLS45.nwb: 1 issue
+2026-12-13 07:15:11,677 [    INFO] [72/458] sub-Paulie/sub-Paulie_ses-zztoldjuiceVLS50.nwb: 1 issue
+2026-12-13 07:15:12,509 [    INFO] [73/458] sub-Paulie/sub-Paulie_ses-zztnewjuiceVLS52.nwb: 1 issue
+2026-12-13 07:15:13,387 [    INFO] [74/458] sub-Paulie/sub-Paulie_ses-zztoldjuiceVLS32.nwb: OK
+2026-12-13 07:15:13,388 [    INFO] [75/458] sub-Paulie/sub-Paulie_ses-zztoldjuiceVLS28.nwb: OK
+2026-12-13 07:15:14,719 [    INFO] [76/458] sub-OktoberfestB/sub-OktoberfestB_ses-gulpVLS32.nwb: 1 issue
+2026-12-13 07:15:15,986 [    INFO] [77/458] sub-OktoberfestB/sub-OktoberfestB_ses-gulpcontrolVLS41.nwb: 1 issue
+2026-12-13 07:15:16,247 [    INFO] [78/458] sub-OktoberfestB/sub-OktoberfestB_ses-gulpcontrolVLS34.nwb: 1 issue
+2026-12-13 07:15:16,776 [    INFO] [79/458] sub-OktoberfestB/sub-OktoberfestB_ses-gulpVLS23.nwb: 1 issue
+2026-12-13 07:15:16,824 [    INFO] [80/458] sub-OktoberfestB/sub-OktoberfestB_ses-gulpcontrolVLS29.nwb: 1 issue
+2026-12-13 07:15:17,556 [    INFO] [81/458] sub-OktoberfestB/sub-OktoberfestB_ses-gulpcontrolnewVLS47.nwb: 1 issue
+2026-12-13 07:15:18,643 [    INFO] [82/458] sub-OktoberfestB/sub-OktoberfestB_ses-gulpcontrolnewVLS43.nwb: 1 issue
+2026-12-13 07:15:19,394 [    INFO] [83/458] sub-OktoberfestB/sub-OktoberfestB_ses-gulpcontrolVLS40.nwb: 1 issue
+2026-12-13 07:15:20,056 [    INFO] [84/458] sub-OktoberfestB/sub-OktoberfestB_ses-gulpVLS26.nwb: 1 issue
+2026-12-13 07:15:21,243 [    INFO] [85/458] sub-OktoberfestB/sub-OktoberfestB_ses-gulpVLS39.nwb: OK
+2026-12-13 07:15:21,783 [    INFO] [86/458] sub-OktoberfestB/sub-OktoberfestB_ses-gulpnewVLS46.nwb: 1 issue
+2026-12-13 07:15:21,788 [    INFO] [87/458] sub-OktoberfestB/sub-OktoberfestB_ses-gulpcontrolVLS25.nwb: 1 issue
+2026-12-13 07:15:22,369 [    INFO] [88/458] sub-OktoberfestB/sub-OktoberfestB_ses-gulpnewVLS42.nwb: 1 issue
+2026-12-13 07:15:22,672 [    INFO] [89/458] sub-Elle/sub-Elle_ses-nojuicevlsVLS35.nwb: 1 issue
+2026-12-13 07:15:24,066 [    INFO] [90/458] sub-Elle/sub-Elle_ses-nojuicevlsVLS39.nwb: 1 issue
+2026-12-13 07:15:24,470 [    INFO] [91/458] sub-Jake/sub-Jake_ses-jakeshamX62.nwb: 1 issue
+2026-12-13 07:15:25,117 [    INFO] [92/458] sub-Jake/sub-Jake_ses-jakeshamX58.nwb: 1 issue
+2026-12-13 07:15:26,454 [    INFO] [93/458] sub-Jake/sub-Jake_ses-jakeshamX60.nwb: 1 issue
+2026-12-13 07:15:27,205 [    INFO] [94/458] sub-Jake/sub-Jake_ses-jakeshamX66.nwb: 1 issue
+2026-12-13 07:15:27,219 [    INFO] [95/458] sub-Jake/sub-Jake_ses-jakeshamX69.nwb: 1 issue
+2026-12-13 07:15:27,537 [    INFO] [96/458] sub-Jake/sub-Jake_ses-jakestimVLS16.nwb: 1 issue
+2026-12-13 07:15:27,745 [    INFO] [97/458] sub-Jake/sub-Jake_ses-jakestimVLS70.nwb: 1 issue
+2026-12-13 07:15:29,338 [    INFO] [98/458] sub-Jake/sub-Jake_ses-jakestimVLS59.nwb: 1 issue
+2026-12-13 07:15:29,410 [    INFO] [99/458] sub-Jake/sub-Jake_ses-jakestimVLS67.nwb: 1 issue
+2026-12-13 07:15:30,049 [    INFO] [100/458] sub-Jake/sub-Jake_ses-jakestimVLS76.nwb: 1 issue
+2026-12-13 07:15:31,592 [    INFO] [101/458] sub-Jake/sub-Jake_ses-zztoldnojuiceVLS81.nwb: 1 issue
+2026-12-13 07:15:32,225 [    INFO] [102/458] sub-Jake/sub-Jake_ses-jakeshamX75.nwb: 1 issue
+2026-12-13 07:15:32,513 [    INFO] [103/458] sub-Jake/sub-Jake_ses-zzsrewshamVLS77.nwb: 1 issue
+2026-12-13 07:15:32,608 [    INFO] [104/458] sub-Jake/sub-Jake_ses-jakeshamX71.nwb: 1 issue
+2026-12-13 07:15:32,686 [    INFO] [105/458] sub-Jake/sub-Jake_ses-jakestimVLS63.nwb: 1 issue
+2026-12-13 07:15:34,778 [    INFO] [106/458] sub-Jake/sub-Jake_ses-jakestimVLS74.nwb: 1 issue
+2026-12-13 07:15:34,961 [    INFO] [107/458] sub-Jake/sub-Jake_ses-jakestimVLS61.nwb: 1 issue
+2026-12-13 07:15:34,973 [    INFO] [108/458] sub-Jake/sub-Jake_ses-zzsrewstimVLS78.nwb: 1 issue
+2026-12-13 07:15:36,767 [    INFO] [109/458] sub-Jake/sub-Jake_ses-jakestimVLS65.nwb: 1 issue
+2026-12-13 07:15:36,898 [    INFO] [110/458] sub-Jake/sub-Jake_ses-jakeshamX64.nwb: 1 issue
+2026-12-13 07:15:37,572 [    INFO] [111/458] sub-Jake/sub-Jake_ses-jakestimVLS72.nwb: 1 issue
+2026-12-13 07:15:37,785 [    INFO] [112/458] sub-Jake/sub-Jake_ses-jakeshamX73.nwb: 1 issue
+2026-12-13 07:15:38,106 [    INFO] [113/458] sub-Jake/sub-Jake_ses-jakeshamX77.nwb: 1 issue
+2026-12-13 07:15:38,676 [    INFO] [114/458] sub-B6/sub-B6_ses-sncSNc10.nwb: 2 issues
+2026-12-13 07:15:39,358 [    INFO] [115/458] sub-B6/sub-B6_ses-vtaVTA12.nwb: 1 issue
+2026-12-13 07:15:39,408 [    INFO] [116/458] sub-B6/sub-B6_ses-dlsgcampDLS13.nwb: 2 issues
+2026-12-13 07:15:40,787 [    INFO] [117/458] sub-B6/sub-B6_ses-dlsgcampDLS11.nwb: 2 issues
+2026-12-13 07:15:41,025 [    INFO] [118/458] sub-B6/sub-B6_ses-sncSNc11.nwb: OK
+2026-12-13 07:15:41,698 [    INFO] [119/458] sub-B6/sub-B6_ses-sncSNc12.nwb: 1 issue
+2026-12-13 07:15:42,067 [    INFO] [120/458] sub-B6/sub-B6_ses-sncSNc9.nwb: 2 issues
+2026-12-13 07:15:42,346 [    INFO] [121/458] sub-B6/sub-B6_ses-dlsgcampDLS10.nwb: 2 issues
+2026-12-13 07:15:42,911 [    INFO] [122/458] sub-B6/sub-B6_ses-sncSNc7.nwb: 2 issues
+2026-12-13 07:15:43,420 [    INFO] [123/458] sub-B6/sub-B6_ses-vtaVTA8.nwb: 2 issues
+2026-12-13 07:15:43,775 [    INFO] [124/458] sub-B6/sub-B6_ses-dlsgcampDLS7.nwb: 2 issues
+2026-12-13 07:15:44,764 [    INFO] [125/458] sub-B6/sub-B6_ses-vtaVTA9.nwb: 2 issues
+2026-12-13 07:15:45,412 [    INFO] [126/458] sub-Fuchsia/sub-Fuchsia_ses-fuchsiashamX32.nwb: 3 issues
+2026-12-13 07:15:46,250 [    INFO] [127/458] sub-Fuchsia/sub-Fuchsia_ses-rdlightVLS20.nwb: 3 issues
+2026-12-13 07:15:46,307 [    INFO] [128/458] sub-Fuchsia/sub-Fuchsia_ses-rdlightVLS16.nwb: OK
+2026-12-13 07:15:47,395 [    INFO] [129/458] sub-Fuchsia/sub-Fuchsia_ses-fuchsiastimVLS27.nwb: 3 issues
+2026-12-13 07:15:47,688 [    INFO] [130/458] sub-Fuchsia/sub-Fuchsia_ses-fuchsiashamX34.nwb: 1 issue
+2026-12-13 07:15:48,496 [    INFO] [131/458] sub-Fuchsia/sub-Fuchsia_ses-fuchsiashamX15.nwb: 1 issue
+2026-12-13 07:15:48,859 [    INFO] [132/458] sub-Fuchsia/sub-Fuchsia_ses-fuchsiashamX17.nwb: 1 issue
+2026-12-13 07:15:49,206 [    INFO] [133/458] sub-Fuchsia/sub-Fuchsia_ses-fuchsiastimVLS18.nwb: OK
+2026-12-13 07:15:50,685 [    INFO] [134/458] sub-Fuchsia/sub-Fuchsia_ses-zztoldnojuiceVLS53.nwb: 1 issue
+2026-12-13 07:15:50,762 [    INFO] [135/458] sub-Fuchsia/sub-Fuchsia_ses-rdlightVLS29.nwb: 2 issues
+2026-12-13 07:15:50,879 [    INFO] [136/458] sub-Fuchsia/sub-Fuchsia_ses-rdlightVLS22.nwb: 3 issues
+2026-12-13 07:15:51,688 [    INFO] [137/458] sub-Fuchsia/sub-Fuchsia_ses-fuchsiastimVLS14.nwb: OK
+2026-12-13 07:15:52,318 [    INFO] [138/458] sub-Fuchsia/sub-Fuchsia_ses-fuchsiashamX19.nwb: 3 issues
+2026-12-13 07:15:53,211 [    INFO] [139/458] sub-Fuchsia/sub-Fuchsia_ses-fuchsiashamX30.nwb: 3 issues
+2026-12-13 07:15:53,510 [    INFO] [140/458] sub-Fuchsia/sub-Fuchsia_ses-fuchsiastimVLS31.nwb: 3 issues
+2026-12-13 07:15:54,599 [    INFO] [141/458] sub-Fuchsia/sub-Fuchsia_ses-zztnewjuiceVLS54.nwb: 1 issue
+2026-12-13 07:15:55,399 [    INFO] [142/458] sub-Fuchsia/sub-Fuchsia_ses-rdlightVLS25.nwb: 2 issues
+2026-12-13 07:15:55,457 [    INFO] [143/458] sub-Fuchsia/sub-Fuchsia_ses-rdlightVLS27.nwb: 3 issues
+2026-12-13 07:15:55,581 [    INFO] [144/458] sub-Fuchsia/sub-Fuchsia_ses-fuchsiastimVLS25.nwb: 2 issues
+2026-12-13 07:15:56,220 [    INFO] [145/458] sub-Fuchsia/sub-Fuchsia_ses-rdlightVLS33.nwb: 3 issues
+2026-12-13 07:15:57,203 [    INFO] [146/458] sub-Fuchsia/sub-Fuchsia_ses-fuchsiashamX28.nwb: 2 issues
+2026-12-13 07:15:57,544 [    INFO] [147/458] sub-Fuchsia/sub-Fuchsia_ses-fuchsiashamX21.nwb: 3 issues
+2026-12-13 07:15:57,958 [    INFO] [148/458] sub-Fuchsia/sub-Fuchsia_ses-fuchsiashamX24.nwb: 2 issues
+2026-12-13 07:15:58,861 [    INFO] [149/458] sub-Fuchsia/sub-Fuchsia_ses-fuchsiashamX26.nwb: 3 issues
+2026-12-13 07:16:00,136 [    INFO] [150/458] sub-Fuchsia/sub-Fuchsia_ses-fuchsiastimVLS16.nwb: OK
+2026-12-13 07:16:00,719 [    INFO] [151/458] sub-Fuchsia/sub-Fuchsia_ses-fuchsiashamX23.nwb: 2 issues
+2026-12-13 07:16:00,819 [    INFO] [152/458] sub-Fuchsia/sub-Fuchsia_ses-zzsrewstimVLS51.nwb: 1 issue
+2026-12-13 07:16:00,820 [    INFO] [153/458] sub-Fuchsia/sub-Fuchsia_ses-zzsallshamVLS46.nwb: 1 issue
+2026-12-13 07:16:01,504 [    INFO] [154/458] sub-Fuchsia/sub-Fuchsia_ses-rdlightVLS31.nwb: 3 issues
+2026-12-13 07:16:02,008 [    INFO] [155/458] sub-Fuchsia/sub-Fuchsia_ses-fuchsiastimVLS20.nwb: 3 issues
+2026-12-13 07:16:02,478 [    INFO] [156/458] sub-Fuchsia/sub-Fuchsia_ses-fuchsiastimVLS29.nwb: 2 issues
+2026-12-13 07:16:04,259 [    INFO] [157/458] sub-Fuchsia/sub-Fuchsia_ses-zzsallstimVLS45.nwb: 1 issue
+2026-12-13 07:16:04,679 [    INFO] [158/458] sub-Fuchsia/sub-Fuchsia_ses-rdlightVLS14.nwb: OK
+2026-12-13 07:16:05,379 [    INFO] [159/458] sub-Fuchsia/sub-Fuchsia_ses-fuchsiastimVLS33.nwb: 3 issues
+2026-12-13 07:16:05,430 [    INFO] [160/458] sub-Fuchsia/sub-Fuchsia_ses-rdlightVLS18.nwb: OK
+2026-12-13 07:16:05,769 [    INFO] [161/458] sub-Fuchsia/sub-Fuchsia_ses-fuchsiastimVLS22.nwb: 3 issues
+2026-12-13 07:16:06,103 [    INFO] [162/458] sub-s5f/sub-s5f_ses-dlightDLS8.nwb: 1 issue
+2026-12-13 07:16:06,438 [    INFO] [163/458] sub-s5f/sub-s5f_ses-dlightDLS9.nwb: 1 issue
+2026-12-13 07:16:07,339 [    INFO] [164/458] sub-s5f/sub-s5f_ses-dlightDLS11.nwb: 1 issue
+2026-12-13 07:16:08,759 [    INFO] [165/458] sub-s5f/sub-s5f_ses-dlightDLS12.nwb: 1 issue
+2026-12-13 07:16:09,306 [    INFO] [166/458] sub-s5f/sub-s5f_ses-dlightDLS13.nwb: 1 issue
+2026-12-13 07:16:09,641 [    INFO] [167/458] sub-s5f/sub-s5f_ses-dlightDLS10.nwb: 1 issue
+2026-12-13 07:16:10,599 [    INFO] [168/458] sub-s3f/sub-s3f_ses-dlightDLS20.nwb: 1 issue
+2026-12-13 07:16:10,878 [    INFO] [169/458] sub-s3f/sub-s3f_ses-dlightDLS21.nwb: 1 issue
+2026-12-13 07:16:11,040 [    INFO] [170/458] sub-s3f/sub-s3f_ses-dlightDLS11.nwb: 1 issue
+2026-12-13 07:16:11,111 [    INFO] [171/458] sub-s3f/sub-s3f_ses-dlightDLS26.nwb: 2 issues
+2026-12-13 07:16:12,376 [    INFO] [172/458] sub-s3f/sub-s3f_ses-dlightDLS24.nwb: 1 issue
+2026-12-13 07:16:12,939 [    INFO] [173/458] sub-s3f/sub-s3f_ses-dlightDLS14.nwb: 1 issue
+2026-12-13 07:16:14,167 [    INFO] [174/458] sub-s3f/sub-s3f_ses-dlightDLS25.nwb: 1 issue
+2026-12-13 07:16:14,231 [    INFO] [175/458] sub-s3f/sub-s3f_ses-dlightDLS16.nwb: 1 issue
+2026-12-13 07:16:15,325 [    INFO] [176/458] sub-s3f/sub-s3f_ses-dlightDLS10.nwb: 1 issue
+2026-12-13 07:16:15,579 [    INFO] [177/458] sub-s3f/sub-s3f_ses-dlightDLS18.nwb: 1 issue
+2026-12-13 07:16:15,678 [    INFO] [178/458] sub-s3f/sub-s3f_ses-dlightDLS23.nwb: 1 issue
+2026-12-13 07:16:15,746 [    INFO] [179/458] sub-s3f/sub-s3f_ses-dlightDLS17.nwb: 1 issue
+2026-12-13 07:16:16,795 [    INFO] [180/458] sub-s3f/sub-s3f_ses-dlightDLS7.nwb: 1 issue
+2026-12-13 07:16:17,692 [    INFO] [181/458] sub-s3f/sub-s3f_ses-dlightDLS19.nwb: 1 issue
+2026-12-13 07:16:19,079 [    INFO] [182/458] sub-s3f/sub-s3f_ses-dlightDLS15.nwb: 1 issue
+2026-12-13 07:16:19,082 [    INFO] [183/458] sub-s3f/sub-s3f_ses-dlightDLS22.nwb: 1 issue
+2026-12-13 07:16:19,858 [    INFO] [184/458] sub-s3f/sub-s3f_ses-dlightDLS13.nwb: 1 issue
+2026-12-13 07:16:20,250 [    INFO] [185/458] sub-s3f/sub-s3f_ses-dlightDLS12.nwb: 1 issue
+2026-12-13 07:16:20,528 [    INFO] [186/458] sub-s3f/sub-s3f_ses-dlightDLS9.nwb: 1 issue
+2026-12-13 07:16:20,673 [    INFO] [187/458] sub-s3f/sub-s3f_ses-dlightDLS5.nwb: 1 issue
+2026-12-13 07:16:21,122 [    INFO] [188/458] sub-s4m/sub-s4m_ses-dlightDLS11.nwb: 1 issue
+2026-12-13 07:16:22,135 [    INFO] [189/458] sub-s4m/sub-s4m_ses-dlightDLS9.nwb: 1 issue
+2026-12-13 07:16:23,753 [    INFO] [190/458] sub-s4m/sub-s4m_ses-dlightDLS10.nwb: 1 issue
+2026-12-13 07:16:23,879 [    INFO] [191/458] sub-s4m/sub-s4m_ses-dlightDLS13.nwb: 1 issue
+2026-12-13 07:16:24,493 [    INFO] [192/458] sub-s4m/sub-s4m_ses-dlightDLS14.nwb: 1 issue
+2026-12-13 07:16:24,929 [    INFO] [193/458] sub-s4m/sub-s4m_ses-dlightDLS15.nwb: 1 issue
+2026-12-13 07:16:25,124 [    INFO] [194/458] sub-s4m/sub-s4m_ses-dlightDLS8.nwb: 1 issue
+2026-12-13 07:16:25,363 [    INFO] [195/458] sub-s4m/sub-s4m_ses-dlightDLS12.nwb: 1 issue
+2026-12-13 07:16:25,847 [    INFO] [196/458] sub-s4m/sub-s4m_ses-dlightDLS7.nwb: 1 issue
+2026-12-13 07:16:26,846 [    INFO] [197/458] sub-s4m/sub-s4m_ses-dlightDLS16.nwb: 1 issue
+2026-12-13 07:16:28,714 [    INFO] [198/458] sub-Loki/sub-Loki_ses-lokishamX18.nwb: 1 issue
+2026-12-13 07:16:29,249 [    INFO] [199/458] sub-Loki/sub-Loki_ses-lokishamX36.nwb: 1 issue
+2026-12-13 07:16:29,436 [    INFO] [200/458] sub-Loki/sub-Loki_ses-lokistimVLS29.nwb: 1 issue
+2026-12-13 07:16:29,776 [    INFO] [201/458] sub-Loki/sub-Loki_ses-zzsrewshamVLS42.nwb: 1 issue
+2026-12-13 07:16:30,367 [    INFO] [202/458] sub-Loki/sub-Loki_ses-rdlightVLS35.nwb: 1 issue
+2026-12-13 07:16:30,524 [    INFO] [203/458] sub-Loki/sub-Loki_ses-zztoldnojuiceVLS48.nwb: 1 issue
+2026-12-13 07:16:31,123 [    INFO] [204/458] sub-Loki/sub-Loki_ses-lokistimVLS25.nwb: 1 issue
+2026-12-13 07:16:32,314 [    INFO] [205/458] sub-Loki/sub-Loki_ses-rdlightVLS27.nwb: 1 issue
+2026-12-13 07:16:33,974 [    INFO] [206/458] sub-Loki/sub-Loki_ses-lokistimVLS21.nwb: 1 issue
+2026-12-13 07:16:34,423 [    INFO] [207/458] sub-Loki/sub-Loki_ses-lokistimVLS19.nwb: 1 issue
+2026-12-13 07:16:34,637 [    INFO] [208/458] sub-Loki/sub-Loki_ses-lokistimVLS31.nwb: 1 issue
+2026-12-13 07:16:34,831 [    INFO] [209/458] sub-Loki/sub-Loki_ses-rdlightVLS25.nwb: 1 issue
+2026-12-13 07:16:35,667 [    INFO] [210/458] sub-Loki/sub-Loki_ses-lokistimVLS27.nwb: 1 issue
+2026-12-13 07:16:35,764 [    INFO] [211/458] sub-Loki/sub-Loki_ses-rdlightVLS31.nwb: 1 issue
+2026-12-13 07:16:36,210 [    INFO] [212/458] sub-Loki/sub-Loki_ses-rdlightVLS21.nwb: 1 issue
+2026-12-13 07:16:37,964 [    INFO] [213/458] sub-Loki/sub-Loki_ses-zzsrewstimVLS45.nwb: 1 issue
+2026-12-13 07:16:39,305 [    INFO] [214/458] sub-Loki/sub-Loki_ses-zztnewjuiceVLS49.nwb: 1 issue
+2026-12-13 07:16:39,479 [    INFO] [215/458] sub-Loki/sub-Loki_ses-lokishamX20.nwb: 1 issue
+2026-12-13 07:16:39,855 [    INFO] [216/458] sub-Loki/sub-Loki_ses-lokishamX34.nwb: 1 issue
+2026-12-13 07:16:40,023 [    INFO] [217/458] sub-Loki/sub-Loki_ses-lokishamX28.nwb: 1 issue
+2026-12-13 07:16:40,679 [    INFO] [218/458] sub-Loki/sub-Loki_ses-rdlightVLS33.nwb: 1 issue
+2026-12-13 07:16:40,898 [    INFO] [219/458] sub-Loki/sub-Loki_ses-lokishamX24.nwb: 1 issue
+2026-12-13 07:16:41,586 [    INFO] [220/458] sub-Loki/sub-Loki_ses-lokistimVLS35.nwb: 1 issue
+2026-12-13 07:16:43,089 [    INFO] [221/458] sub-Loki/sub-Loki_ses-zzjVLS41.nwb: 1 issue
+2026-12-13 07:16:44,624 [    INFO] [222/458] sub-Loki/sub-Loki_ses-lokishamX30.nwb: 1 issue
+2026-12-13 07:16:45,017 [    INFO] [223/458] sub-Loki/sub-Loki_ses-lokishamX26.nwb: 1 issue
+2026-12-13 07:16:45,046 [    INFO] [224/458] sub-Loki/sub-Loki_ses-rdlightVLS17.nwb: 1 issue
+2026-12-13 07:16:45,053 [    INFO] [225/458] sub-Loki/sub-Loki_ses-rdlightVLS29.nwb: 1 issue
+2026-12-13 07:16:46,111 [    INFO] [226/458] sub-Loki/sub-Loki_ses-lokishamX32.nwb: 1 issue
+2026-12-13 07:16:46,161 [    INFO] [227/458] sub-Loki/sub-Loki_ses-lokistimVLS23.nwb: 1 issue
+2026-12-13 07:16:46,743 [    INFO] [228/458] sub-Loki/sub-Loki_ses-lokistimVLS17.nwb: 1 issue
+2026-12-13 07:16:48,504 [    INFO] [229/458] sub-Loki/sub-Loki_ses-lokishamX22.nwb: 1 issue
+2026-12-13 07:16:49,779 [    INFO] [230/458] sub-Loki/sub-Loki_ses-lokistimVLS33.nwb: 1 issue
+2026-12-13 07:16:50,570 [    INFO] [231/458] sub-Loki/sub-Loki_ses-rdlightVLS23.nwb: 1 issue
+2026-12-13 07:16:50,677 [    INFO] [232/458] sub-Loki/sub-Loki_ses-rdlightVLS19.nwb: 1 issue
+2026-12-13 07:16:50,740 [    INFO] [233/458] sub-Jack/sub-Jack_ses-zzsallshamVLS72.nwb: 1 issue
+2026-12-13 07:16:51,146 [    INFO] [234/458] sub-Jack/sub-Jack_ses-zzsallshamVLS69.nwb: 1 issue
+2026-12-13 07:16:51,179 [    INFO] [235/458] sub-Jack/sub-Jack_ses-jackstimVLS54.nwb: 1 issue
+2026-12-13 07:16:51,444 [    INFO] [236/458] sub-Jack/sub-Jack_ses-jackstimVLS46.nwb: 1 issue
+2026-12-13 07:16:54,006 [    INFO] [237/458] sub-Jack/sub-Jack_ses-zzsallstimVLS71.nwb: 1 issue
+2026-12-13 07:16:54,301 [    INFO] [238/458] sub-Jack/sub-Jack_ses-jackstimVLS34.nwb: 1 issue
+2026-12-13 07:16:54,841 [    INFO] [239/458] sub-Jack/sub-Jack_ses-jackshamX47.nwb: 1 issue
+2026-12-13 07:16:55,365 [    INFO] [240/458] sub-Jack/sub-Jack_ses-jackstimVLS36.nwb: 1 issue
+2026-12-13 07:16:55,405 [    INFO] [241/458] sub-Jack/sub-Jack_ses-nojuicevlsVLS41.nwb: 1 issue
+2026-12-13 07:16:55,779 [    INFO] [242/458] sub-Jack/sub-Jack_ses-jackstimVLS58.nwb: 3 issues
+2026-12-13 07:16:55,860 [    INFO] [243/458] sub-Jack/sub-Jack_ses-jackshamX55.nwb: 1 issue
+2026-12-13 07:16:56,221 [    INFO] [244/458] sub-Jack/sub-Jack_ses-jackstimVLS26.nwb: 1 issue
+2026-12-13 07:16:58,967 [    INFO] [245/458] sub-Jack/sub-Jack_ses-jackstimVLS38.nwb: 1 issue
+2026-12-13 07:16:59,699 [    INFO] [246/458] sub-Jack/sub-Jack_ses-jackstimVLS48.nwb: 1 issue
+2026-12-13 07:16:59,924 [    INFO] [247/458] sub-Jack/sub-Jack_ses-zzsrewstimVLS74.nwb: 1 issue
+2026-12-13 07:17:00,077 [    INFO] [248/458] sub-Jack/sub-Jack_ses-jackstimVLS60.nwb: 3 issues
+2026-12-13 07:17:00,484 [    INFO] [249/458] sub-Jack/sub-Jack_ses-jackshamX59.nwb: 1 issue
+2026-12-13 07:17:00,996 [    INFO] [250/458] sub-Jack/sub-Jack_ses-zzsrewstimVLS78.nwb: 1 issue
+2026-12-13 07:17:01,210 [    INFO] [251/458] sub-Jack/sub-Jack_ses-jackstimVLS50.nwb: 1 issue
+2026-12-13 07:17:01,401 [    INFO] [252/458] sub-Jack/sub-Jack_ses-zzsrewshamVLS75.nwb: 1 issue
+2026-12-13 07:17:04,428 [    INFO] [253/458] sub-Jack/sub-Jack_ses-zzsrewshamVLS72.nwb: 1 issue
+2026-12-13 07:17:04,873 [    INFO] [254/458] sub-Jack/sub-Jack_ses-jackshamX49.nwb: 1 issue
+2026-12-13 07:17:04,898 [    INFO] [255/458] sub-Jack/sub-Jack_ses-jackshamX53.nwb: 1 issue
+2026-12-13 07:17:04,912 [    INFO] [256/458] sub-Jack/sub-Jack_ses-jackstimVLS52.nwb: OK
+2026-12-13 07:17:05,310 [    INFO] [257/458] sub-Jack/sub-Jack_ses-jackshamX51.nwb: 1 issue
+2026-12-13 07:17:05,498 [    INFO] [258/458] sub-H7/sub-H7_ses-dlsgcampDLS8.nwb: 2 issues
+2026-12-13 07:17:05,646 [    INFO] [259/458] sub-H7/sub-H7_ses-dlsgcampDLS14p2.nwb: 2 issues
+2026-12-13 07:17:05,839 [    INFO] [260/458] sub-Jack/sub-Jack_ses-jackstimVLS28.nwb: 1 issue
+2026-12-13 07:17:08,484 [    INFO] [261/458] sub-H7/sub-H7_ses-sncSNc10.nwb: 2 issues
+2026-12-13 07:17:09,142 [    INFO] [262/458] sub-H7/sub-H7_ses-sncSNc8.nwb: 2 issues
+2026-12-13 07:17:09,252 [    INFO] [263/458] sub-H7/sub-H7_ses-sncSNc11.nwb: 2 issues
+2026-12-13 07:17:09,282 [    INFO] [264/458] sub-H7/sub-H7_ses-dlsgcampDLS12.nwb: 2 issues
+2026-12-13 07:17:09,405 [    INFO] [265/458] sub-H7/sub-H7_ses-dlsgcampDLS10.nwb: 2 issues
+2026-12-13 07:17:09,449 [    INFO] [266/458] sub-H7/sub-H7_ses-sncSNc9.nwb: 2 issues
+2026-12-13 07:17:10,276 [    INFO] [267/458] sub-Feisty/sub-Feisty_ses-feistyshamX38.nwb: 1 issue
+2026-12-13 07:17:11,054 [    INFO] [268/458] sub-Feisty/sub-Feisty_ses-feistystimVLS24.nwb: 1 issue
+2026-12-13 07:17:13,470 [    INFO] [269/458] sub-Feisty/sub-Feisty_ses-feistystimVLS40.nwb: 1 issue
+2026-12-13 07:17:13,985 [    INFO] [270/458] sub-Feisty/sub-Feisty_ses-feistyshamX36.nwb: 1 issue
+2026-12-13 07:17:14,242 [    INFO] [271/458] sub-Feisty/sub-Feisty_ses-feistystimVLS16.nwb: 1 issue
+2026-12-13 07:17:14,501 [    INFO] [272/458] sub-Feisty/sub-Feisty_ses-feistystimVLS22.nwb: 1 issue
+2026-12-13 07:17:14,676 [    INFO] [273/458] sub-Feisty/sub-Feisty_ses-feistyshamX23.nwb: 1 issue
+2026-12-13 07:17:14,864 [    INFO] [274/458] sub-Feisty/sub-Feisty_ses-feistystimVLS37.nwb: 1 issue
+2026-12-13 07:17:15,099 [    INFO] [275/458] sub-Feisty/sub-Feisty_ses-feistystimVLS18.nwb: 1 issue
+2026-12-13 07:17:15,201 [    INFO] [276/458] sub-Feisty/sub-Feisty_ses-feistyshamX27.nwb: 1 issue
+2026-12-13 07:17:18,394 [    INFO] [277/458] sub-Feisty/sub-Feisty_ses-feistystimVLS26.nwb: 1 issue
+2026-12-13 07:17:18,815 [    INFO] [278/458] sub-Feisty/sub-Feisty_ses-feistystimVLS20.nwb: 1 issue
+2026-12-13 07:17:19,441 [    INFO] [279/458] sub-Feisty/sub-Feisty_ses-feistyshamX29.nwb: 1 issue
+2026-12-13 07:17:19,597 [    INFO] [280/458] sub-Feisty/sub-Feisty_ses-feistyshamX17.nwb: 1 issue
+2026-12-13 07:17:19,944 [    INFO] [281/458] sub-Feisty/sub-Feisty_ses-feistystimVLS35.nwb: 1 issue
+2026-12-13 07:17:19,976 [    INFO] [282/458] sub-Feisty/sub-Feisty_ses-feistyshamX25.nwb: 1 issue
+2026-12-13 07:17:20,014 [    INFO] [283/458] sub-Feisty/sub-Feisty_ses-feistystimVLS28.nwb: 1 issue
+2026-12-13 07:17:20,021 [    INFO] [284/458] sub-Feisty/sub-Feisty_ses-feistyshamX19.nwb: 1 issue
+2026-12-13 07:17:23,587 [    INFO] [285/458] sub-Feisty/sub-Feisty_ses-feistyshamX21.nwb: 1 issue
+2026-12-13 07:17:23,660 [    INFO] [286/458] sub-s1f/sub-s1f_ses-dlightDLS11.nwb: 1 issue
+2026-12-13 07:17:23,801 [    INFO] [287/458] sub-Feisty/sub-Feisty_ses-feistyshamX41.nwb: 1 issue
+2026-12-13 07:17:24,613 [    INFO] [288/458] sub-s1f/sub-s1f_ses-dlightDLS7.nwb: 1 issue
+2026-12-13 07:17:24,857 [    INFO] [289/458] sub-s1f/sub-s1f_ses-dlightDLS24.nwb: 1 issue
+2026-12-13 07:17:24,924 [    INFO] [290/458] sub-s1f/sub-s1f_ses-dlightDLS5.nwb: 1 issue
+2026-12-13 07:17:25,043 [    INFO] [291/458] sub-s1f/sub-s1f_ses-dlightDLS21.nwb: 1 issue
+2026-12-13 07:17:25,104 [    INFO] [292/458] sub-s1f/sub-s1f_ses-dlightDLS9.nwb: 1 issue
+2026-12-13 07:17:28,181 [    INFO] [293/458] sub-s1f/sub-s1f_ses-dlightDLS23.nwb: 1 issue
+2026-12-13 07:17:28,195 [    INFO] [294/458] sub-s1f/sub-s1f_ses-dlightDLS13.nwb: 1 issue
+2026-12-13 07:17:28,579 [    INFO] [295/458] sub-s1f/sub-s1f_ses-dlightDLS17.nwb: 1 issue
+2026-12-13 07:17:28,805 [    INFO] [296/458] sub-s1f/sub-s1f_ses-dlightDLS16.nwb: 1 issue
+2026-12-13 07:17:29,234 [    INFO] [297/458] sub-s1f/sub-s1f_ses-dlightDLS12.nwb: 1 issue
+2026-12-13 07:17:29,795 [    INFO] [298/458] sub-s1f/sub-s1f_ses-dlightDLS10.nwb: 1 issue
+2026-12-13 07:17:29,992 [    INFO] [299/458] sub-s1f/sub-s1f_ses-dlightDLS15.nwb: 1 issue
+2026-12-13 07:17:30,135 [    INFO] [300/458] sub-s1f/sub-s1f_ses-dlightDLS14.nwb: 1 issue
+2026-12-13 07:17:32,828 [    INFO] [301/458] sub-s1f/sub-s1f_ses-dlightDLS19.nwb: 1 issue
+2026-12-13 07:17:32,996 [    INFO] [302/458] sub-s1f/sub-s1f_ses-dlightDLS26.nwb: 1 issue
+2026-12-13 07:17:33,008 [    INFO] [303/458] sub-s1f/sub-s1f_ses-dlightDLS20.nwb: 1 issue
+2026-12-13 07:17:33,383 [    INFO] [304/458] sub-s1f/sub-s1f_ses-dlightDLS25.nwb: 1 issue
+2026-12-13 07:17:33,899 [    INFO] [305/458] sub-s1f/sub-s1f_ses-dlightDLS18.nwb: 1 issue
+2026-12-13 07:17:34,771 [    INFO] [306/458] sub-Oktoberfest/sub-Oktoberfest_ses-rdlightVLS26.nwb: 3 issues
+2026-12-13 07:17:35,293 [    INFO] [307/458] sub-Oktoberfest/sub-Oktoberfest_ses-oktstimVLS20.nwb: 3 issues
+2026-12-13 07:17:35,533 [    INFO] [308/458] sub-Oktoberfest/sub-Oktoberfest_ses-zzsrewstimVLS47.nwb: 1 issue
+2026-12-13 07:17:37,792 [    INFO] [309/458] sub-Oktoberfest/sub-Oktoberfest_ses-oktshamX17.nwb: OK
+2026-12-13 07:17:37,941 [    INFO] [310/458] sub-Oktoberfest/sub-Oktoberfest_ses-rdlightVLS30.nwb: 2 issues
+2026-12-13 07:17:38,131 [    INFO] [311/458] sub-Oktoberfest/sub-Oktoberfest_ses-oktstimVLS18.nwb: 1 issue
+2026-12-13 07:17:38,251 [    INFO] [312/458] sub-Oktoberfest/sub-Oktoberfest_ses-oktstimVLS24.nwb: 2 issues
+2026-12-13 07:17:38,528 [    INFO] [313/458] sub-Oktoberfest/sub-Oktoberfest_ses-rdlightVLS24.nwb: 2 issues
+2026-12-13 07:17:39,904 [    INFO] [314/458] sub-Oktoberfest/sub-Oktoberfest_ses-zzjmatchedVLS43.nwb: 1 issue
+2026-12-13 07:17:40,181 [    INFO] [315/458] sub-Oktoberfest/sub-Oktoberfest_ses-oktshamX23.nwb: 3 issues
+2026-12-13 07:17:40,729 [    INFO] [316/458] sub-Oktoberfest/sub-Oktoberfest_ses-zztoldnojuiceVLS49.nwb: 1 issue
+2026-12-13 07:17:42,291 [    INFO] [317/458] sub-Oktoberfest/sub-Oktoberfest_ses-rdlightVLS22.nwb: 2 issues
+2026-12-13 07:17:42,759 [    INFO] [318/458] sub-Oktoberfest/sub-Oktoberfest_ses-rdlightVLS32.nwb: 2 issues
+2026-12-13 07:17:42,799 [    INFO] [319/458] sub-Oktoberfest/sub-Oktoberfest_ses-oktshamX33.nwb: 3 issues
+2026-12-13 07:17:43,001 [    INFO] [320/458] sub-Oktoberfest/sub-Oktoberfest_ses-oktstimVLS28.nwb: 2 issues
+2026-12-13 07:17:43,219 [    INFO] [321/458] sub-Oktoberfest/sub-Oktoberfest_ses-oktshamX25.nwb: 3 issues
+2026-12-13 07:17:44,397 [    INFO] [322/458] sub-Oktoberfest/sub-Oktoberfest_ses-oktshamX19.nwb: 3 issues
+2026-12-13 07:17:44,844 [    INFO] [323/458] sub-Oktoberfest/sub-Oktoberfest_ses-rdlightVLS16.nwb: OK
+2026-12-13 07:17:45,430 [    INFO] [324/458] sub-Oktoberfest/sub-Oktoberfest_ses-oktstimVLS22.nwb: 2 issues
+2026-12-13 07:17:46,696 [    INFO] [325/458] sub-Oktoberfest/sub-Oktoberfest_ses-oktstimVLS16.nwb: OK
+2026-12-13 07:17:47,368 [    INFO] [326/458] sub-Oktoberfest/sub-Oktoberfest_ses-oktstimVLS30.nwb: 2 issues
+2026-12-13 07:17:47,424 [    INFO] [327/458] sub-Oktoberfest/sub-Oktoberfest_ses-oktshamX31.nwb: 2 issues
+2026-12-13 07:17:47,812 [    INFO] [328/458] sub-Oktoberfest/sub-Oktoberfest_ses-oktstimVLS14.nwb: OK
+2026-12-13 07:17:48,077 [    INFO] [329/458] sub-Oktoberfest/sub-Oktoberfest_ses-zzjVLS42.nwb: 1 issue
+2026-12-13 07:17:48,682 [    INFO] [330/458] sub-Oktoberfest/sub-Oktoberfest_ses-oktshamX21.nwb: 3 issues
+2026-12-13 07:17:49,419 [    INFO] [331/458] sub-Oktoberfest/sub-Oktoberfest_ses-oktstimVLS32.nwb: 2 issues
+2026-12-13 07:17:49,597 [    INFO] [332/458] sub-Oktoberfest/sub-Oktoberfest_ses-oktshamX15.nwb: OK
+2026-12-13 07:17:51,515 [    INFO] [333/458] sub-Oktoberfest/sub-Oktoberfest_ses-oktshamX29.nwb: 2 issues
+2026-12-13 07:17:52,492 [    INFO] [334/458] sub-Oktoberfest/sub-Oktoberfest_ses-zztnewjuiceVLS52.nwb: 1 issue
+2026-12-13 07:17:52,502 [    INFO] [335/458] sub-Oktoberfest/sub-Oktoberfest_ses-rdlightVLS28.nwb: 2 issues
+2026-12-13 07:17:53,181 [    INFO] [336/458] sub-Oktoberfest/sub-Oktoberfest_ses-zzjmatchedVLS40.nwb: 1 issue
+2026-12-13 07:17:53,371 [    INFO] [337/458] sub-Oktoberfest/sub-Oktoberfest_ses-rdlightVLS14.nwb: OK
+2026-12-13 07:17:53,516 [    INFO] [338/458] sub-Oktoberfest/sub-Oktoberfest_ses-zztnewjuiceVLS51.nwb: 1 issue
+2026-12-13 07:17:54,478 [    INFO] [339/458] sub-Oktoberfest/sub-Oktoberfest_ses-rdlightVLS20.nwb: 3 issues
+2026-12-13 07:17:54,743 [    INFO] [340/458] sub-Oktoberfest/sub-Oktoberfest_ses-rdlightVLS18.nwb: 1 issue
+2026-12-13 07:17:56,087 [    INFO] [341/458] sub-Oktoberfest/sub-Oktoberfest_ses-oktshamX27.nwb: 2 issues
+2026-12-13 07:17:57,005 [    INFO] [342/458] sub-Oktoberfest/sub-Oktoberfest_ses-oktstimVLS26.nwb: 3 issues
+2026-12-13 07:17:58,378 [    INFO] [343/458] sub-Peter/sub-Peter_ses-gulpVLS25.nwb: 1 issue
+2026-12-13 07:17:58,621 [    INFO] [344/458] sub-Peter/sub-Peter_ses-gulpcontrolVLS32.nwb: 2 issues
+2026-12-13 07:17:59,133 [    INFO] [345/458] sub-Peter/sub-Peter_ses-gulpVLS34.nwb: 1 issue
+2026-12-13 07:17:59,447 [    INFO] [346/458] sub-Peter/sub-Peter_ses-gulpcontrolVLS36.nwb: 1 issue
+2026-12-13 07:17:59,642 [    INFO] [347/458] sub-Peter/sub-Peter_ses-gulpVLS20.nwb: 1 issue
+2026-12-13 07:18:01,014 [    INFO] [348/458] sub-Peter/sub-Peter_ses-gulpVLS30.nwb: 1 issue
+2026-12-13 07:18:02,048 [    INFO] [349/458] sub-Peter/sub-Peter_ses-gulpcontrolnewVLS41.nwb: 1 issue
+2026-12-13 07:18:03,053 [    INFO] [350/458] sub-Peter/sub-Peter_ses-gulpnewVLS40.nwb: 1 issue
+2026-12-13 07:18:03,653 [    INFO] [351/458] sub-Peter/sub-Peter_ses-gulpcontrolVLS28.nwb: 1 issue
+2026-12-13 07:18:03,688 [    INFO] [352/458] sub-Thor/sub-Thor_ses-zzjmatchedVLS41.nwb: 1 issue
+2026-12-13 07:18:04,458 [    INFO] [353/458] sub-Thor/sub-Thor_ses-rdlightVLS26.nwb: 1 issue
+2026-12-13 07:18:04,930 [    INFO] [354/458] sub-Thor/sub-Thor_ses-rdlightVLS32.nwb: 1 issue
+2026-12-13 07:18:04,987 [    INFO] [355/458] sub-Thor/sub-Thor_ses-thorshamX35.nwb: 1 issue
+2026-12-13 07:18:06,438 [    INFO] [356/458] sub-Thor/sub-Thor_ses-rdlightVLS24.nwb: 1 issue
+2026-12-13 07:18:07,155 [    INFO] [357/458] sub-Thor/sub-Thor_ses-zzsrewstimVLS44.nwb: 1 issue
+2026-12-13 07:18:08,204 [    INFO] [358/458] sub-Thor/sub-Thor_ses-thorshamX33.nwb: 1 issue
+2026-12-13 07:18:08,575 [    INFO] [359/458] sub-Thor/sub-Thor_ses-thorshamX25.nwb: 1 issue
+2026-12-13 07:18:08,713 [    INFO] [360/458] sub-Thor/sub-Thor_ses-thorshamX29.nwb: 1 issue
+2026-12-13 07:18:09,441 [    INFO] [361/458] sub-Thor/sub-Thor_ses-rdlightVLS20.nwb: 1 issue
+2026-12-13 07:18:09,831 [    INFO] [362/458] sub-Thor/sub-Thor_ses-thorstimVLS22.nwb: 1 issue
+2026-12-13 07:18:10,261 [    INFO] [363/458] sub-Thor/sub-Thor_ses-thorstimVLS32.nwb: 1 issue
+2026-12-13 07:18:11,767 [    INFO] [364/458] sub-Thor/sub-Thor_ses-thorstimVLS20.nwb: 1 issue
+2026-12-13 07:18:12,506 [    INFO] [365/458] sub-Thor/sub-Thor_ses-thorstimVLS16.nwb: 1 issue
+2026-12-13 07:18:13,108 [    INFO] [366/458] sub-Thor/sub-Thor_ses-rdlightVLS28.nwb: 1 issue
+2026-12-13 07:18:13,726 [    INFO] [367/458] sub-Thor/sub-Thor_ses-zzsrewshamVLS41.nwb: 1 issue
+2026-12-13 07:18:13,868 [    INFO] [368/458] sub-Thor/sub-Thor_ses-rdlightVLS18.nwb: 1 issue
+2026-12-13 07:18:14,400 [    INFO] [369/458] sub-Thor/sub-Thor_ses-thorstimVLS34.nwb: 1 issue
+2026-12-13 07:18:14,948 [    INFO] [370/458] sub-Thor/sub-Thor_ses-zzjVLS40.nwb: 1 issue
+2026-12-13 07:18:15,404 [    INFO] [371/458] sub-Thor/sub-Thor_ses-rdlightVLS34.nwb: 1 issue
+2026-12-13 07:18:16,657 [    INFO] [372/458] sub-Thor/sub-Thor_ses-thorshamX17.nwb: 1 issue
+2026-12-13 07:18:17,524 [    INFO] [373/458] sub-Thor/sub-Thor_ses-thorstimVLS30.nwb: 1 issue
+2026-12-13 07:18:18,126 [    INFO] [374/458] sub-Thor/sub-Thor_ses-thorshamX31.nwb: 1 issue
+2026-12-13 07:18:19,107 [    INFO] [375/458] sub-Thor/sub-Thor_ses-zztnewjuiceVLS47.nwb: 1 issue
+2026-12-13 07:18:19,262 [    INFO] [376/458] sub-Thor/sub-Thor_ses-thorshamX23.nwb: 1 issue
+2026-12-13 07:18:19,505 [    INFO] [377/458] sub-Thor/sub-Thor_ses-thorstimVLS24.nwb: 1 issue
+2026-12-13 07:18:19,960 [    INFO] [378/458] sub-Thor/sub-Thor_ses-thorstimVLS26.nwb: 1 issue
+2026-12-13 07:18:20,818 [    INFO] [379/458] sub-Thor/sub-Thor_ses-zztnewjuiceVLS46.nwb: 1 issue
+2026-12-13 07:18:21,659 [    INFO] [380/458] sub-Thor/sub-Thor_ses-zzjmatchedVLS38.nwb: 1 issue
+2026-12-13 07:18:22,829 [    INFO] [381/458] sub-Thor/sub-Thor_ses-zztoldnojuiceVLS45.nwb: 1 issue
+2026-12-13 07:18:22,969 [    INFO] [382/458] sub-Thor/sub-Thor_ses-rdlightVLS22.nwb: 1 issue
+2026-12-13 07:18:24,038 [    INFO] [383/458] sub-Thor/sub-Thor_ses-rdlightVLS16.nwb: 1 issue
+2026-12-13 07:18:24,124 [    INFO] [384/458] sub-Thor/sub-Thor_ses-thorshamX21.nwb: 1 issue
+2026-12-13 07:18:24,450 [    INFO] [385/458] sub-Thor/sub-Thor_ses-thorstimVLS18.nwb: 1 issue
+2026-12-13 07:18:25,043 [    INFO] [386/458] sub-Thor/sub-Thor_ses-thorshamX27.nwb: 1 issue
+2026-12-13 07:18:25,754 [    INFO] [387/458] sub-Thor/sub-Thor_ses-rdlightVLS30.nwb: 1 issue
+2026-12-13 07:18:26,812 [    INFO] [388/458] sub-Thor/sub-Thor_ses-thorstimVLS28.nwb: 1 issue
+2026-12-13 07:18:27,154 [    INFO] [389/458] sub-H6/sub-H6_ses-vtaVTA15.nwb: 2 issues
+2026-12-13 07:18:27,825 [    INFO] [390/458] sub-Thor/sub-Thor_ses-thorshamX19.nwb: 1 issue
+2026-12-13 07:18:27,951 [    INFO] [391/458] sub-H6/sub-H6_ses-sncSNc7p1.nwb: 2 issues
+2026-12-13 07:18:28,339 [    INFO] [392/458] sub-H6/sub-H6_ses-vtaVTA12.nwb: 2 issues
+2026-12-13 07:18:28,361 [    INFO] [393/458] sub-H6/sub-H6_ses-vtaVTA9.nwb: 2 issues
+2026-12-13 07:18:29,597 [    INFO] [394/458] sub-g1m/sub-g1m_ses-da2mDLS11.nwb: 1 issue
+2026-12-13 07:18:30,127 [    INFO] [395/458] sub-g1m/sub-g1m_ses-da2mDLS8.nwb: 1 issue
+2026-12-13 07:18:31,208 [    INFO] [396/458] sub-g1m/sub-g1m_ses-da2mDLS6.nwb: 1 issue
+2026-12-13 07:18:32,150 [    INFO] [397/458] sub-g1m/sub-g1m_ses-da2mDLS10.nwb: 2 issues
+2026-12-13 07:18:32,304 [    INFO] [398/458] sub-g1m/sub-g1m_ses-da2mDLS7.nwb: 1 issue
+2026-12-13 07:18:32,832 [    INFO] [399/458] sub-g1m/sub-g1m_ses-da2mDLS9.nwb: 2 issues
+2026-12-13 07:18:33,429 [    INFO] [400/458] sub-g1m/sub-g1m_ses-da2mDLS12.nwb: 1 issue
+2026-12-13 07:18:34,230 [    INFO] [401/458] sub-Bob/sub-Bob_ses-gulpcontrolVLS31.nwb: 1 issue
+2026-12-13 07:18:35,317 [    INFO] [402/458] sub-Bob/sub-Bob_ses-gulpVLS35.nwb: 1 issue
+2026-12-13 07:18:36,174 [    INFO] [403/458] sub-Bob/sub-Bob_ses-gulpcontrolVLS36.nwb: 1 issue
+2026-12-13 07:18:37,072 [    INFO] [404/458] sub-Bob/sub-Bob_ses-gulpnewVLS37.nwb: 1 issue
+2026-12-13 07:18:37,671 [    INFO] [405/458] sub-Bob/sub-Bob_ses-gulpVLS19.nwb: 1 issue
+2026-12-13 07:18:38,091 [    INFO] [406/458] sub-s2m/sub-s2m_ses-dlightDLS21p2.nwb: 1 issue
+2026-12-13 07:18:38,501 [    INFO] [407/458] sub-Bob/sub-Bob_ses-gulpVLS29.nwb: 1 issue
+2026-12-13 07:18:38,502 [    INFO] [408/458] sub-Bob/sub-Bob_ses-gulpcontrolnewVLS38.nwb: 1 issue
+2026-12-13 07:18:38,758 [    INFO] [409/458] sub-s2m/sub-s2m_ses-dlightDLS14.nwb: 1 issue
+2026-12-13 07:18:39,994 [    INFO] [410/458] sub-s2m/sub-s2m_ses-dlightDLS13.nwb: 1 issue
+2026-12-13 07:18:40,936 [    INFO] [411/458] sub-s2m/sub-s2m_ses-dlightDLS9.nwb: 1 issue
+2026-12-13 07:18:41,832 [    INFO] [412/458] sub-s2m/sub-s2m_ses-dlightDLS7.nwb: 1 issue
+2026-12-13 07:18:42,998 [    INFO] [413/458] sub-s2m/sub-s2m_ses-dlightDLS8.nwb: 1 issue
+2026-12-13 07:18:43,209 [    INFO] [414/458] sub-s2m/sub-s2m_ses-dlightDLS18.nwb: 1 issue
+2026-12-13 07:18:43,559 [    INFO] [415/458] sub-s2m/sub-s2m_ses-dlightDLS10.nwb: 1 issue
+2026-12-13 07:18:43,901 [    INFO] [416/458] sub-s2m/sub-s2m_ses-dlightDLS22.nwb: 1 issue
+2026-12-13 07:18:44,199 [    INFO] [417/458] sub-s2m/sub-s2m_ses-dlightDLS15.nwb: 1 issue
+2026-12-13 07:18:44,791 [    INFO] [418/458] sub-s2m/sub-s2m_ses-dlightDLS19.nwb: 1 issue
+2026-12-13 07:18:46,012 [    INFO] [419/458] sub-s2m/sub-s2m_ses-dlightDLS12.nwb: 1 issue
+2026-12-13 07:18:46,414 [    INFO] [420/458] sub-s2m/sub-s2m_ses-dlightDLS17.nwb: OK
+2026-12-13 07:18:47,961 [    INFO] [421/458] sub-s2m/sub-s2m_ses-dlightDLS21p1.nwb: 1 issue
+2026-12-13 07:18:47,995 [    INFO] [422/458] sub-s2m/sub-s2m_ses-dlightDLS11.nwb: 1 issue
+2026-12-13 07:18:48,266 [    INFO] [423/458] sub-s2m/sub-s2m_ses-dlightDLS20.nwb: 1 issue
+2026-12-13 07:18:49,023 [    INFO] [424/458] sub-Alana/sub-Alana_ses-nojuicevlsVLS44.nwb: 1 issue
+2026-12-13 07:18:49,260 [    INFO] [425/458] sub-Alana/sub-Alana_ses-nojuicevlsVLS45.nwb: 1 issue
+2026-12-13 07:18:50,120 [    INFO] [426/458] sub-Alana/sub-Alana_ses-nojuicevlsVLS42.nwb: 1 issue
+2026-12-13 07:18:50,409 [    INFO] [427/458] sub-g5m/sub-g5m_ses-da2mDLS6.nwb: 1 issue
+2026-12-13 07:18:51,323 [    INFO] [428/458] sub-g5m/sub-g5m_ses-da2mDLS12.nwb: 1 issue
+2026-12-13 07:18:52,694 [    INFO] [429/458] sub-g5m/sub-g5m_ses-da2mDLS7.nwb: 1 issue
+2026-12-13 07:18:52,789 [    INFO] [430/458] sub-g5m/sub-g5m_ses-da2mDLS11.nwb: 1 issue
+2026-12-13 07:18:53,247 [    INFO] [431/458] sub-g5m/sub-g5m_ses-da2mDLS10.nwb: 1 issue
+2026-12-13 07:18:53,637 [    INFO] [432/458] sub-g5m/sub-g5m_ses-da2mDLS8.nwb: 2 issues
+2026-12-13 07:18:53,724 [    INFO] [433/458] sub-Lazarus/sub-Lazarus_ses-lazarusstimVLS31.nwb: 1 issue
+2026-12-13 07:18:54,660 [    INFO] [434/458] sub-Lazarus/sub-Lazarus_ses-lazarusshamX18.nwb: 1 issue
+2026-12-13 07:18:54,767 [    INFO] [435/458] sub-Lazarus/sub-Lazarus_ses-lazarusshamX24.nwb: 1 issue
+2026-12-13 07:18:55,558 [    INFO] [436/458] sub-Lazarus/sub-Lazarus_ses-lazarusshamX30.nwb: 1 issue
+2026-12-13 07:18:57,776 [    INFO] [437/458] sub-Lazarus/sub-Lazarus_ses-lazarusstimVLS25.nwb: 1 issue
+2026-12-13 07:18:57,806 [    INFO] [438/458] sub-Lazarus/sub-Lazarus_ses-lazarusshamX28.nwb: 1 issue
+2026-12-13 07:18:57,880 [    INFO] [439/458] sub-Lazarus/sub-Lazarus_ses-lazarusstimVLS23.nwb: 1 issue
+2026-12-13 07:18:57,977 [    INFO] [440/458] sub-Lazarus/sub-Lazarus_ses-lazarusstimVLS21.nwb: 1 issue
+2026-12-13 07:18:57,984 [    INFO] [441/458] sub-Lazarus/sub-Lazarus_ses-lazarusshamX16.nwb: 1 issue
+2026-12-13 07:18:58,884 [    INFO] [442/458] sub-Lazarus/sub-Lazarus_ses-lazarusshamX32.nwb: 1 issue
+2026-12-13 07:19:00,203 [    INFO] [443/458] sub-Lazarus/sub-Lazarus_ses-lazarusstimVLS27.nwb: 1 issue
+2026-12-13 07:19:00,341 [    INFO] [444/458] sub-Lazarus/sub-Lazarus_ses-lazarusstimVLS29.nwb: 1 issue
+2026-12-13 07:19:01,954 [    INFO] [445/458] sub-Lazarus/sub-Lazarus_ses-lazarusshamX20.nwb: 1 issue
+2026-12-13 07:19:01,973 [    INFO] [446/458] sub-Lazarus/sub-Lazarus_ses-lazarusshamX34.nwb: 1 issue
+2026-12-13 07:19:02,246 [    INFO] [447/458] sub-Lazarus/sub-Lazarus_ses-lazarusshamX22.nwb: 1 issue
+2026-12-13 07:19:03,219 [    INFO] [448/458] sub-Lazarus/sub-Lazarus_ses-lazarusstimVLS17.nwb: 1 issue
+2026-12-13 07:19:03,219 [    INFO] [449/458] sub-Lazarus/sub-Lazarus_ses-lazarusstimVLS15.nwb: 1 issue
+2026-12-13 07:19:03,834 [    INFO] [450/458] sub-Lazarus/sub-Lazarus_ses-lazarusstimVLS33.nwb: 1 issue
+2026-12-13 07:19:04,307 [    INFO] [451/458] sub-Lazarus/sub-Lazarus_ses-lazarusshamX26.nwb: 1 issue
+2026-12-13 07:19:05,440 [    INFO] [452/458] sub-Lazarus/sub-Lazarus_ses-lazarusstimVLS19.nwb: 1 issue
+2026-12-13 07:19:06,728 [    INFO] [453/458] sub-g2f/sub-g2f_ses-da2mDLS11.nwb: 1 issue
+2026-12-13 07:19:06,742 [    INFO] [454/458] sub-g2f/sub-g2f_ses-da2mDLS5.nwb: 1 issue
+2026-12-13 07:19:06,766 [    INFO] [455/458] sub-g2f/sub-g2f_ses-da2mDLS9.nwb: 2 issues
+2026-12-13 07:19:08,087 [    INFO] [456/458] sub-g2f/sub-g2f_ses-da2mDLS7.nwb: 1 issue
+2026-12-13 07:19:08,096 [    INFO] [457/458] sub-g2f/sub-g2f_ses-da2mDLS8.nwb: 1 issue
+2026-12-13 07:19:08,719 [    INFO] [458/458] sub-g2f/sub-g2f_ses-da2mDLS12.nwb: 1 issue
+2026-12-13 07:19:10,305 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1015
+By severity:
+  WARNING: 557
+  INFO: 458
+By validator:
+  nwbinspector: 557
+  dandi: 458
+By standard:
+  N/A: 557
+  DANDI-LAYOUT: 458
+2026-12-13 07:19:10,309 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-07.14.13Z-3955.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-13 07:19:11,210 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-07.19.11Z-102654.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/002006/002006/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/002006/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-13T07:19:16+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 002006 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/002006 --output ./derivatives bash './code/run.sh' '.' '002006' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/002006/draft/dandiset.yaml?versionId=3wjscFFRNPZyFsI21x_H8KuGXI44Qiyb'
+Log files location: ./logs/duct_
+Wall Clock Time: 309.011 sec
+Memory Peak Usage (RSS): 2.3 GB
+Memory Average Usage (RSS): 2.0 GB
+Virtual Memory Peak Usage (VSZ): 3.3 TB
+Virtual Memory Average Usage (VSZ): 218.9 GB
+Memory Peak Percentage: 12.90%
+Memory Average Percentage: 11.45%
+CPU Peak Usage: 476.70%
+Average CPU Usage: 107.62%
+
